@@ -1,12 +1,6 @@
-# 🍃 chill
+# chill
 
-> **Chill** — a standalone, aesthetic, human-friendly coding language.  
-> Simpler than Python. Easier than anything. Reads like natural English.
-
-[![made with C](https://img.shields.io/badge/made%20with-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![platform: linux](https://img.shields.io/badge/platform-linux-lightgrey.svg)](https://github.com)
-[![status: beta](https://img.shields.io/badge/status-beta-yellow.svg)](https://github.com)
+a coding language that reads like regular English. simpler than python. easier than almost anything.
 
 ```chill
 say "hello world 🍃"
@@ -15,9 +9,7 @@ name is "Riad"
 age is 20
 
 if name is "Riad" then
-    say "hi " + name + ", you are " + age + " years old"
-else
-    say "who are you?"
+    say "hi " + name
 end
 
 repeat 3 times
@@ -25,7 +17,7 @@ repeat 3 times
 end
 
 to greet someone:
-    say "hello " + someone + "! stay chill 🌿"
+    say "hello " + someone
 end
 
 greet "Riad"
@@ -34,134 +26,59 @@ what is your name? -> your_name
 say "nice to meet you " + your_name
 ```
 
-## ✨ Why Chill?
+## what this is
 
-| | Chill | Python |
-|---|---|---|
-| Print | `say "hi"` | `print("hi")` |
-| Variable | `name is "Riad"` | `name = "Riad"` |
-| Function | `to greet x: ... end` | `def greet(x): ...` |
-| Loop | `repeat 3 times ... end` | `for i in range(3): ...` |
-| Input | `what is your name? -> n` | `n = input(...)` |
-| Setup | none (just `.chill`) | indentation rules, colons |
+chill is a tiny programming language. it's written in C, so there's no python, no node, no runtime to install — just compile it once and run `.chill` files.
 
-No semicolons. No boilerplate. No indentation rules. Just write it like you'd say it.
+the goal wasn't to replace python or build something "enterprise." it was to make a language that feels like writing notes to yourself.
 
-## 🚀 Get Started
-
-### Build
+## how to use it
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/chill-lang.git
+git clone https://github.com/riad185/chill-lang.git
 cd chill-lang
 make
-```
-
-### Run a program
-
-```bash
 ./chill samples/hello.chill
 ```
 
-### Run the samples
+you'll be asked for your name. type something and hit enter.
 
-```bash
-make test
-```
+## what it can do
 
-## 📖 Tutorial
+- `say "hello"` — print stuff
+- `name is "Riad"` — variables
+- `+` `-` `*` `/` — math (text and numbers mix fine)
+- `is` / `is not` / `<` `>` — comparisons
+- `if ... then ... else ... end` — conditionals
+- `repeat 3 times ... end` — loops
+- `to greet someone: ... end` — functions
+- `what is your name? -> n` — ask for input
+- `# comments`
 
-See [`TUTORIAL.md`](TUTORIAL.md) for a full, beginner-friendly walkthrough.
+that's basically it.
 
-## 🗂️ Project Layout
+## files
 
 ```
 chill-lang/
-├── chill.c          # the language interpreter (standalone C)
-├── chill            # compiled binary (run `make`)
-├── Makefile         # build / test / run
-├── README.md        # this file
-├── TUTORIAL.md      # full beginner tutorial
-├── LICENSE          # MIT
-├── .gitignore
-└── samples/
-    ├── hello.chill
-    └── math.chill
+├── chill.c         # the interpreter (C)
+├── Makefile        # build it
+├── index.html      # website
+├── style.css
+├── script.js
+├── README.md       # this file
+├── TUTORIAL.md     # walkthrough if you've never coded
+├── LICENSE         # MIT
+├── samples/
+│   ├── hello.chill
+│   └── math.chill
+└── .github/workflows/
+    ├── ci.yml      # tests on push
+    └── pages.yml   # deploys the website
 ```
 
-## 🧠 Language Reference
+## license
 
-### Print
-```chill
-say "hello"
-say "you are " + age
-```
+MIT — do whatever you want with it.
 
-### Variables
-```chill
-name is "Riad"
-age is 20
-pi is 3.14
-```
-
-### Math
-`+ - * /` — text and numbers auto-convert:
-```chill
-say "age is " + age
-```
-
-### Comparisons
-`is` `is not` `<` `>` `<=` `>=` `==` `!=`
-
-### Conditionals
-```chill
-if mood is "good" then
-    say "nice"
-else
-    say "stay chill"
-end
-```
-
-### Loops
-```chill
-repeat 5 times
-    say "vibe ✅"
-end
-```
-
-### Functions
-```chill
-to greet person:
-    say "hello " + person
-end
-
-greet "Riad"
-```
-
-### Input
-```chill
-what is your name? -> your_name
-say "nice to meet you " + your_name
-```
-
-### Comments
-```chill
-# this is a comment
-```
-
-## 🤝 Contributing
-
-Chill is small by design. Open an issue to suggest a feature, or send a PR.
-
-1. Fork it
-2. Make your change
-3. `make test`
-4. Submit a PR
-
-## 📄 License
-
-MIT — see [`LICENSE`](LICENSE).
-
----
-
-Made with 🍃 by Riad. Stay chill ✌️
+made by riad. stay chill ✌️🍃
