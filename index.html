@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>chill — a coding language that feels like hanging out</title>
-    <meta name="description" content="chill is a simple coding language that reads like natural English. No boilerplate, no stress.">
+    <title>chill — a coding language that reads like English</title>
+    <meta name="description" content="chill is a tiny coding language written in C. It reads like regular English. Simpler than Python, easier than almost anything.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Georgia&family=Menlo&display=swap" rel="stylesheet">
@@ -29,34 +29,34 @@
     <header id="home" class="hero">
         <div class="hero-content">
             <span class="hero-badge">a language for people</span>
-            <h1>Code that doesn't feel like <span style="color:var(--accent);">work</span></h1>
-            <p class="hero-sub">chill is a tiny coding language that reads like regular English. Simpler than Python. Easier than almost anything. It's written in C, so there's nothing to install except a compiler.</p>
+            <h1>Code that doesn't feel like <span class="accent">work</span></h1>
+            <p class="hero-sub">chill is a tiny coding language written in C. It reads like regular English. No boilerplate, no stress. Simpler than Python, easier than almost anything.</p>
             <div class="hero-actions">
                 <a href="#download" class="btn btn-primary">Get it</a>
                 <a href="#tutorial" class="btn btn-outline">Learn it</a>
             </div>
             <div class="hero-code">
-<pre><code class="chill"><span class="line">say "hello world 🍃"</span>
+<pre><code class="chill"><span class="line"><span class="kw">say</span> <span class="str">"hello world 🍃"</span></span>
 <span class="line"></span>
-<span class="line">name is "Riad"</span>
-<span class="line">age is 20</span>
+<span class="line"><span class="kw">name</span> <span class="kw">is</span> <span class="str">"Riad"</span></span>
+<span class="line"><span class="kw">age</span> <span class="kw">is</span> <span class="num">20</span></span>
 <span class="line"></span>
-<span class="line">if name is "Riad" then</span>
-<span class="line">    say "hi " + name</span>
-<span class="line">end</span>
+<span class="line"><span class="kw">if</span> <span class="kw">name</span> <span class="kw">is</span> <span class="str">"Riad"</span> <span class="kw">then</span></span>
+<span class="line">    <span class="kw">say</span> <span class="str">"hi "</span> + <span class="kw">name</span></span>
+<span class="line"><span class="kw">end</span></span>
 <span class="line"></span>
-<span class="line">repeat 3 times</span>
-<span class="line">    say "vibe check passed ✅"</span>
-<span class="line">end</span>
+<span class="line"><span class="kw">repeat</span> <span class="num">3</span> <span class="kw">times</span></span>
+<span class="line">    <span class="kw">say</span> <span class="str">"vibe check passed ✅"</span></span>
+<span class="line"><span class="kw">end</span></span>
 <span class="line"></span>
-<span class="line">to greet someone:</span>
-<span class="line">    say "hello " + someone</span>
-<span class="line">end</span>
+<span class="line"><span class="kw">to</span> <span class="kw">greet</span> <span class="kw">someone</span>:</span>
+<span class="line">    <span class="kw">say</span> <span class="str">"hello "</span> + <span class="kw">someone</span></span>
+<span class="line"><span class="kw">end</span></span>
 <span class="line"></span>
-<span class="line">greet "Riad"</span>
+<span class="line"><span class="kw">greet</span> <span class="str">"Riad"</span></span>
 <span class="line"></span>
-<span class="line">what is your name? -> your_name</span>
-<span class="line">say "nice to meet you " + your_name</span></code></pre>
+<span class="line"><span class="kw">what</span> <span class="kw">is</span> <span class="kw">your</span> <span class="kw">name</span>? -&gt; <span class="kw">your_name</span></span>
+<span class="line"><span class="kw">say</span> <span class="str">"nice to meet you "</span> + <span class="kw">your_name</span></span></code></pre>
             </div>
         </div>
     </header>
@@ -78,7 +78,7 @@
                 <div class="feature-card">
                     <div class="feature-icon">⚡</div>
                     <h3>it's C</h3>
-                    <p>A real compiled interpreter. Zero dependencies. Compile it once, run your <code>.chill</code> files.</p>
+                    <p>A real compiled interpreter. Zero dependencies. Compile once, run your <code>.chill</code> files.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">🍃</div>
@@ -150,7 +150,7 @@
                     <span class="dot green"></span>
                     <span class="play-title">main.chill</span>
                 </div>
-                <textarea id="code-input" placeholder="say "hello world 🍃"">say "hello world 🍃"
+                <textarea id="code-input" placeholder='say "hello world 🍃"'>say "hello world 🍃"
 
 name is "Riad"
 age is 20

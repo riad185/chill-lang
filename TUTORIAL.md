@@ -1,6 +1,6 @@
 # chill tutorial
 
-if you've never coded before, start here. if you have, this will take like five minutes.
+if you've never coded before, start here. if you have, this takes five minutes.
 
 chill reads like English. that's the whole point.
 
@@ -18,7 +18,7 @@ run it:
 ./chill first.chill
 ```
 
-`say` just prints what comes after it. easy.
+`say` just prints what comes after it.
 
 ## lesson 2: variables
 
@@ -32,7 +32,7 @@ say age
 
 `is` is how you assign things. no equals signs, no weird symbols.
 
-you can stick text and numbers together with `+`:
+stick text and numbers together with `+`:
 
 ```chill
 say "hi " + name + ", you are " + age
@@ -92,7 +92,7 @@ what is your name? -> your_name
 say "nice to meet you " + your_name
 ```
 
-the program will pause and wait for you to type something.
+the program pauses and waits for you to type something.
 
 ## lesson 8: comments
 
@@ -103,7 +103,7 @@ say "this part runs"
 
 ## all together
 
-`samples/hello.chill` puts it together. run it with:
+`samples/hello.chill` puts it together:
 
 ```bash
 printf 'Riad\n' | ./chill samples/hello.chill
@@ -111,7 +111,7 @@ printf 'Riad\n' | ./chill samples/hello.chill
 
 ## that's it
 
-write `.chill` files in any text editor, build once with `make`, and run them with `./chill file.chill`.
+write `.chill` files in any text editor, build once with `make`, run them with `./chill file.chill`.
 
 if something breaks or you want something added, open an issue on github.
 

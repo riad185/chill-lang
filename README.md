@@ -28,7 +28,7 @@ say "nice to meet you " + your_name
 
 ## what this is
 
-chill is a tiny programming language. it's written in C, so there's no python, no node, no runtime to install — just compile it once and run `.chill` files.
+chill is a tiny programming language written in C. no python, no node, no runtime — just compile it once and run `.chill` files.
 
 the goal wasn't to replace python or build something "enterprise." it was to make a language that feels like writing notes to yourself.
 
