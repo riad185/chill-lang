@@ -1,16 +1,23 @@
-CC      ?= gcc
+CC      ?= cc
 CFLAGS  ?= -O2 -Wall -Wextra
 LDLIBS  := -lm
 
 SRC     := chill.c
 BIN     := chill
+PREFIX  ?= /usr/local
 
-.PHONY: all clean run test
+.PHONY: all clean install uninstall run test
 
 all: $(BIN)
 
 $(BIN): $(SRC)
 	$(CC) $(CFLAGS) -o $@ $< $(LDLIBS)
+
+install: $(BIN)
+	install -m 0755 $(BIN) $(DESTDIR)$(PREFIX)/bin/chill
+
+uninstall:
+	rm -f $(DESTDIR)$(PREFIX)/bin/chill
 
 run: $(BIN)
 	./$(BIN) samples/hello.chill

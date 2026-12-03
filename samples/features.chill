@@ -1,0 +1,51 @@
+say "chill features demo 🍃"
+
+say "--- math ---"
+a is 10
+b is 5
+say a + b
+say a - b
+say a * b
+say a / b
+
+say "--- if / else ---"
+mood is "good"
+if mood is "good" then
+    say "nice vibe"
+else
+    say "stay chill"
+end
+
+say "--- repeat ---"
+repeat 2 times
+    say "loop vibe ✅"
+end
+
+say "--- functions ---"
+to add x y:
+    say x + y
+end
+add 3 4
+
+say "--- lists ---"
+nums is ""
+append 10 to nums
+append 20 to nums
+append 30 to nums
+say nums[0]
+say nums[1]
+say nums[2]
+
+say "--- system ---"
+system "echo from system command"
+
+say "--- files ---"
+write "/tmp/chill_demo.txt" "hello from chill"
+read "/tmp/chill_demo.txt" -> f
+say f
+
+say "--- input ---"
+what is your name? -> n
+say "hi " + n
+
+say "all features work ✅"

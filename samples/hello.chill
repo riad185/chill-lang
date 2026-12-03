@@ -4,11 +4,11 @@ name is "Riad"
 age is 20
 
 if name is "Riad" then
-    say "hi " + name + "! you are " + age + " years old"
+    say "hi " + name + ", you are " + age
 end
 
 repeat 3 times
-    say "vibe check... passed ✅"
+    say "vibe check passed ✅"
 end
 
 to greet someone:
@@ -19,5 +19,3 @@ greet "Riad"
 
 what is your name? -> your_name
 say "nice to meet you " + your_name
-
-say "all good. stay chill ✌️"

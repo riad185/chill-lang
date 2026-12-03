@@ -47,7 +47,6 @@
       <li><a href="#home">Home</a></li>
       <li><a href="#features">Features</a></li>
       <li><a href="#syntax">Syntax</a></li>
-      <li><a href="#examples">Examples</a></li>
       <li><a href="#install">Install</a></li>
       <li><a href="https://github.com/riad185/chill-lang">GitHub</a></li>
     </ul>
@@ -58,7 +57,7 @@
   <div class="wrap">
     <span class="tag">chill • v0.1</span>
     <h1>A coding language that reads like English</h1>
-    <p class="lead">Simpler than Python. Easier than almost anything. Written in C — no dependencies, just compile and run. A tiny language for writing small programs without the boilerplate.</p>
+    <p class="lead">Simpler than Python. Easier than almost anything. Written in C — no dependencies, just compile and run. Install it on your device and run <code>chill file.chill</code> from anywhere.</p>
     <div class="btns">
       <a href="#install" class="btn primary">Install</a>
       <a href="https://github.com/riad185/chill-lang" class="btn outline">View on GitHub</a>
@@ -72,19 +71,27 @@
     <div class="grid">
       <div class="card">
         <h3>Reads like English</h3>
-        <p><code>name is "Riad"</code> instead of <code>name = "Riad"</code>. It just says what it means.</p>
+        <p><code>name is "Riad"</code> instead of <code>name = "Riad"</code>.</p>
       </div>
       <div class="card">
         <h3>No boilerplate</h3>
-        <p>No semicolons, no indentation rules, no <code>def</code> or <code>print()</code>. Just write it.</p>
+        <p>No semicolons, no indentation rules, no <code>def</code> or <code>print()</code>.</p>
       </div>
       <div class="card">
         <h3>It's C</h3>
-        <p>A real compiled interpreter. Zero dependencies. Compile once, run your <code>.chill</code> files.</p>
+        <p>A real compiled interpreter. Install once, run from anywhere on your PATH.</p>
+      </div>
+      <div class="card">
+        <h3>System &amp; files</h3>
+        <p>Run shell commands, read and write files from your chill programs.</p>
+      </div>
+      <div class="card">
+        <h3>Lists &amp; functions</h3>
+        <p>Arrays with indexing, reusable functions with arguments.</p>
       </div>
       <div class="card">
         <h3>Keeps it small</h3>
-        <p>Print, variables, math, if/else, loops, functions, input. That's it. Enough to build stuff.</p>
+        <p>Print, variables, math, if/else, loops, functions, input, lists, system, files.</p>
       </div>
     </div>
   </div>
@@ -119,35 +126,15 @@ end
 greet "Riad"</code></pre>
     <h3>Input</h3>
     <pre><code>what is your name? -> n</code></pre>
-    <h3>Comments</h3>
-    <pre><code># this is a comment</code></pre>
-  </div>
-</section>
-
-<section id="examples">
-  <div class="wrap">
-    <h2>Full Example</h2>
-    <pre><code>say "hello world 🍃"
-
-name is "Riad"
-age is 20
-
-if name is "Riad" then
-    say "hi " + name + ", you are " + age
-end
-
-repeat 3 times
-    say "vibe check passed ✅"
-end
-
-to greet someone:
-    say "hello " + someone + "! stay chill 🌿"
-end
-
-greet "Riad"
-
-what is your name? -> your_name
-say "nice to meet you " + your_name</code></pre>
+    <h3>Lists</h3>
+    <pre><code>nums is ""
+append 10 to nums
+say nums[0]</code></pre>
+    <h3>System</h3>
+    <pre><code>system "echo hello"</code></pre>
+    <h3>Files</h3>
+    <pre><code>write "/tmp/f.txt" "data"
+read "/tmp/f.txt" -> v</code></pre>
   </div>
 </section>
 
@@ -157,8 +144,9 @@ say "nice to meet you " + your_name</code></pre>
     <pre>git clone https://github.com/riad185/chill-lang.git
 cd chill-lang
 make
-./chill samples/hello.chill</pre>
-    <p>That's it. Print, variables, math, if/else, loops, functions, input. No dependencies besides a C compiler.</p>
+./install.sh
+chill samples/hello.chill</pre>
+    <p><code>./install.sh</code> puts <code>chill</code> on your PATH so you can run it from anywhere.</p>
   </div>
 </section>
 
