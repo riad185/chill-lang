@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build chill
+        run: make
+
+      - name: Run hello.chill
+        run: printf 'Riad\n' | ./chill samples/hello.chill
+
+      - name: Run math.chill
+        run: ./chill samples/math.chill

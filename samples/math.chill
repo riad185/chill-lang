@@ -1,0 +1,29 @@
+say "chill math 🧮"
+
+a is 10
+b is 5
+
+say "a + b = " + (a + b)
+say "a - b = " + (a - b)
+say "a * b = " + (a * b)
+say "a / b = " + (a / b)
+
+if a is b then
+    say "they are the same"
+else
+    say "they are different"
+end
+
+to max x y:
+    if x > y then
+        say x + " is bigger"
+    else
+        say y + " is bigger"
+    end
+end
+
+max a b
+
+repeat 2 times
+    say "loop vibe ✅"
+end

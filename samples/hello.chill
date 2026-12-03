@@ -1,0 +1,23 @@
+say "hello world 🍃"
+
+name is "Riad"
+age is 20
+
+if name is "Riad" then
+    say "hi " + name + "! you are " + age + " years old"
+end
+
+repeat 3 times
+    say "vibe check... passed ✅"
+end
+
+to greet someone:
+    say "hello " + someone + "! stay chill 🌿"
+end
+
+greet "Riad"
+
+what is your name? -> your_name
+say "nice to meet you " + your_name
+
+say "all good. stay chill ✌️"

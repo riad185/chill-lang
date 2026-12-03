@@ -1,0 +1,21 @@
+# Compiled binary
+chill
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+/tmp/*.chill

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chill — the aesthetic human-friendly coding language</title>
+    <meta name="description" content="Chill — simpler than Python, easier than anything. A standalone C coding language that reads like natural English.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">🍃 chill</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#syntax">Syntax</a>
+                <a href="#tutorial">Tutorial</a>
+                <a href="#download">Download</a>
+                <a href="https://github.com/YOUR_USERNAME/chill-lang" class="nav-btn">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">v0.1.0 • standalone C</span>
+            <h1>Code that feels like <span class="gradient-text">chilling</span></h1>
+            <p class="hero-sub">Simpler than Python. Easier than anything. A coding language that reads like natural human English.</p>
+            <div class="hero-actions">
+                <a href="#download" class="btn btn-primary">Get Started</a>
+                <a href="#tutorial" class="btn btn-outline">Read Tutorial</a>
+            </div>
+            <div class="hero-code">
+<pre><code class="chill">say "hello world 🍃"
+
+name is "Riad"
+age is 20
+
+if name is "Riad" then
+    say "hi " + name + ", you are " + age
+end
+
+repeat 3 times
+    say "vibe check passed ✅"
+end
+
+to greet someone:
+    say "hello " + someone + "! stay chill 🌿"
+end
+
+greet "Riad"
+
+what is your name? -> your_name
+say "nice to meet you " + your_name</pre>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="section">
+        <div class="container">
+            <h2 class="section-title">Why <span class="accent">Chill?</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚫</div>
+                    <h3>No boilerplate</h3>
+                    <p>No semicolons, no indentation rules, no `def` or `print()`. Just write what you mean.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🇬🇧</div>
+                    <h3>Natural English</h3>
+                    <p>`name is "Riad"`, `say "hello"`, `what is your name? -> n`. Code that reads like a sentence.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Standalone C</h3>
+                    <p>Compiled C interpreter. Zero dependencies. No Python, no runtime, just `make` and run.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍃</div>
+                    <h3>Aesthetic</h3>
+                    <p>Emojis, soft colors, and a vibe that makes coding feel relaxed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Syntax -->
+    <section id="syntax" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Language <span class="accent">Reference</span></h2>
+            <div class="syntax-grid">
+                <div class="syntax-card">
+                    <h3>Print</h3>
+<pre><code class="chill">say "hello world"</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>Variables</h3>
+<pre><code class="chill">name is "Riad"
+age is 20</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>Math</h3>
+<pre><code class="chill">say a + b
+say "age is " + age</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>If / Else</h3>
+<pre><code class="chill">if mood is "good" then
+    say "nice"
+else
+    say "stay chill"
+end</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>Loops</h3>
+<pre><code class="chill">repeat 3 times
+    say "vibe ✅"
+end</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>Functions</h3>
+<pre><code class="chill">to greet someone:
+    say "hello " + someone
+end
+
+greet "Riad"</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>Input</h3>
+<pre><code class="chill">what is your name? -> n
+say "hi " + n</code></pre>
+                </div>
+                <div class="syntax-card">
+                    <h3>Comments</h3>
+<pre><code class="chill"># this is a comment</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Try it live (simulator) -->
+    <section id="try" class="section">
+        <div class="container">
+            <h2 class="section-title">Try <span class="accent">It Live</span></h2>
+            <div class="playground">
+                <div class="play-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="play-title">main.chill</span>
+                </div>
+                <textarea id="code-input" placeholder="say "hello world 🍃"">say "hello world 🍃"
+
+name is "Riad"
+age is 20
+
+say "hi " + name + ", you are " + age</textarea>
+                <div class="play-output" id="play-output"></div>
+                <button class="btn btn-primary" id="run-btn">Run</button>
+            </div>
+            <p class="play-note">💡 This is a frontend demo (simulated). For real execution, clone the repo and run `make`.</p>
+        </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Download <span class="accent">Chill</span></h2>
+            <div class="download-card">
+                <h3>Clone the repo</h3>
+<pre><code class="bash">git clone https://github.com/YOUR_USERNAME/chill-lang.git
+cd chill-lang
+make
+./chill samples/hello.chill</code></pre>
+                <div class="download-links">
+                    <a href="https://github.com/YOUR_USERNAME/chill-lang" class="btn btn-outline">View on GitHub</a>
+                    <a href="#tutorial" class="btn btn-primary">Read Tutorial</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">🍃 chill</div>
+                <p class="footer-text">Simpler than Python. Easier than anything. Stay chill.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/YOUR_USERNAME/chill-lang">GitHub</a>
+                    <a href="#tutorial">Tutorial</a>
+                    <a href="LICENSE">License (MIT)</a>
+                </div>
+            </div>
+            <p class="footer-copy">Made with 🍃 by Riad. 2026.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
