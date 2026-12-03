@@ -5,53 +5,122 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>chill — a simple coding language</title>
 <style>
-  body { background:#0c0e0a; color:#ddd; font-family:sans-serif; line-height:1.6; padding:2rem; max-width:700px; margin:0 auto; }
-  a { color:#7aa56b; text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  h1 { font-family:Georgia,serif; color:#e8e8e0; font-size:2rem; }
-  pre { background:#121511; border:1px solid #2a3028; padding:1rem; border-radius:8px; overflow-x:auto; font-family:monospace; font-size:0.9rem; }
-  .kw { color:#7aa56b; } .str { color:#a8855c; } .num { color:#d4a373; }
-  .tag { display:inline-block; background:#191d17; border:1px solid #2a3028; padding:4px 10px; border-radius:12px; font-size:0.8rem; color:#a8855c; margin-bottom:1rem; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #ffffff; color: #111; line-height: 1.6; padding: 0; }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 60px 0 20px; text-align: left; }
+  h1 { font-size: 3rem; letter-spacing: -0.5px; margin-bottom: 12px; font-weight: 700; }
+  .tag { display: inline-block; font-size: 0.8rem; letter-spacing: 0.1em; color: #666; margin-bottom: 14px; text-transform: uppercase; }
+  p.lead { font-size: 1.15rem; color: #444; max-width: 600px; margin-bottom: 24px; }
+  .btns { display: flex; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; }
+  a.btn { display: inline-block; padding: 10px 20px; border-radius: 6px; font-size: 0.95rem; font-weight: 500; text-decoration: none; }
+  a.btn.primary { background: #111; color: #fff; }
+  a.btn.primary:hover { background: #000; }
+  a.btn.outline { border: 1px solid #111; color: #111; }
+  a.btn.outline:hover { background: #f5f5f5; }
+  nav { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e5e5e5; z-index: 50; }
+  nav ul { list-style: none; display: flex; gap: 24px; padding: 14px 0; font-size: 0.9rem; }
+  nav a { color: #111; text-decoration: none; font-weight: 500; }
+  nav a:hover { color: #666; }
+  section { padding: 56px 0; border-top: 1px solid #e5e5e5; }
+  h2 { font-size: 1.7rem; margin-bottom: 24px; font-weight: 700; letter-spacing: -0.5px; }
+  h3 { font-size: 1.1rem; margin-bottom: 10px; font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+  card { background: #fafafa; border: 1px solid #eaeaea; border-radius: 8px; padding: 20px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; background: #f2f2f2; padding: 2px 6px; border-radius: 4px; }
+  .card { background: #fafafa; border: 1px solid #eaeaea; border-radius: 8px; padding: 20px; }
+  pre { background: #f2f2f2; border: 1px solid #e5e5e5; border-radius: 8px; padding: 16px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; line-height: 1.5; }
+  .footer { padding: 40px 0; border-top: 1px solid #e5e5e5; color: #666; font-size: 0.9rem; text-align: center; }
+  .footer a { color: #666; text-decoration: none; margin: 0 12px; }
+  .footer a:hover { color: #111; }
 </style>
 </head>
 <body>
 
-<span class="tag">chill • v0.1</span>
+<nav>
+  <div class="container">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#syntax">Syntax</a></li>
+      <li><a href="#tutorial">Tutorial</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="https://github.com/riad185/chill-lang">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
 
-<h1>chill</h1>
-<p>A tiny coding language that reads like English. Simpler than Python. Written in C.</p>
+<header id="home">
+  <div class="container">
+    <span class="tag">chill • v0.1</span>
+    <h1>A coding language that reads like English</h1>
+    <p class="lead">Simpler than Python. Easier than almost anything. Written in C — no dependencies, just compile and run.</p>
+    <div class="btns">
+      <a href="#install" class="btn primary">Install</a>
+      <a href="https://github.com/riad185/chill-lang" class="btn outline">View on GitHub</a>
+    </div>
+  </div>
+</header>
 
-<pre><code><span class="kw">say</span> "hello world 🍃"
+<section id="syntax">
+  <div class="container">
+    <h2>Syntax</h2>
+    <div class="grid">
+      <div class="card"><h3>Say</h3><code>say "hello world"</code></div>
+      <div class="card"><h3>Variables</h3><code>name is "Riad"<br>age is 20</code></div>
+      <div class="card"><h3>Math</h3><code>say a + b<br>say "age is " + age</code></div>
+      <div class="card"><h3>If / Else</h3><code>if mood is "good" then<br>&nbsp;&nbsp;say "nice"<br>else<br>&nbsp;&nbsp;say "stay chill"<br>end</code></div>
+      <div class="card"><h3>Loops</h3><code>repeat 3 times<br>&nbsp;&nbsp;say "vibe ✅"<br>end</code></div>
+      <div class="card"><h3>Functions</h3><code>to greet someone:<br>&nbsp;&nbsp;say "hi " + someone<br>end</code></div>
+      <div class="card"><h3>Input</h3><code>what is your name? -> n</code></div>
+    </div>
+  </div>
+</section>
 
-<span class="kw">name</span> <span class="kw">is</span> "Riad"
-<span class="kw">age</span> <span class="kw">is</span> 20
+<section id="tutorial">
+  <div class="container">
+    <h2>Tutorial</h2>
+    <pre><code>say "hello world 🍃"
 
-<span class="kw">if</span> <span class="kw">name</span> <span class="kw">is</span> "Riad" <span class="kw">then</span>
-    <span class="kw">say</span> "hi " + <span class="kw">name</span>
-<span class="kw">end</span>
+name is "Riad"
+age is 20
 
-<span class="kw">repeat</span> 3 <span class="kw">times</span>
-    <span class="kw">say</span> "vibe check ✅"
-<span class="kw">end</span>
+if name is "Riad" then
+    say "hi " + name
+end
 
-<span class="kw">to</span> <span class="kw">greet</span> someone:
-    <span class="kw">say</span> "hello " + someone
-<span class="kw">end</span>
+repeat 3 times
+    say "vibe check passed ✅"
+end
 
-<span class="kw">greet</span> "Riad"
+to greet someone:
+    say "hello " + someone
+end
 
-<span class="kw">what</span> <span class="kw">is</span> your name? -&gt; your_name
-<span class="kw">say</span> "nice to meet you " + your_name</code></pre>
+greet "Riad"
 
-<p><a href="https://github.com/riad185/chill-lang">GitHub repo</a> · <a href="#download">Download</a></p>
+what is your name? -> your_name
+say "nice to meet you " + your_name</code></pre>
+  </div>
+</section>
 
-<h2 id="download">Get it</h2>
-<pre>git clone https://github.com/riad185/chill-lang.git
+<section id="install">
+  <div class="container">
+    <h2>Install</h2>
+    <pre>git clone https://github.com/riad185/chill-lang.git
 cd chill-lang
 make
 ./chill samples/hello.chill</pre>
+    <p>That's it. Print, variables, math, if/else, loops, functions, input.</p>
+  </div>
+</section>
 
-<p><small>Made by riad. Stay chill ✌️🍃</small></p>
+<div class="footer">
+  <div class="container">
+    <a href="https://github.com/riad185/chill-lang">GitHub</a>
+    <a href="LICENSE">License</a>
+    <span>Made by riad. Stay chill ✌️🍃</span>
+  </div>
+</div>
 
 </body>
 </html>

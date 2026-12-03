@@ -35,6 +35,6 @@ make
 ./chill samples/hello.chill
 ```
 
-That's it. Print, variables, math, if/else, loops, functions, input.
+Print, variables, math, if/else, loops, functions, input. That's it.
 
 Made by riad. Stay chill ✌️🍃
