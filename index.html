@@ -6,7 +6,7 @@
 <title>chill — a simple coding language</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #ffffff; color: #111; line-height: 1.6; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #ffffff; color: #111; line-height: 1.6; }
   .wrap { max-width: 800px; margin: 0 auto; padding: 0 24px; }
   header { padding: 56px 0 24px; }
   nav { border-bottom: 1px solid #e5e5e5; padding: 16px 0; }
@@ -47,6 +47,7 @@
       <li><a href="#home">Home</a></li>
       <li><a href="#features">Features</a></li>
       <li><a href="#syntax">Syntax</a></li>
+      <li><a href="#examples">Examples</a></li>
       <li><a href="#install">Install</a></li>
       <li><a href="https://github.com/riad185/chill-lang">GitHub</a></li>
     </ul>
@@ -57,7 +58,7 @@
   <div class="wrap">
     <span class="tag">chill • v0.1</span>
     <h1>A coding language that reads like English</h1>
-    <p class="lead">Simpler than Python. Easier than almost anything. Written in C — no dependencies, just compile and run.</p>
+    <p class="lead">Simpler than Python. Easier than almost anything. Written in C — no dependencies, just compile and run. A tiny language for writing small programs without the boilerplate.</p>
     <div class="btns">
       <a href="#install" class="btn primary">Install</a>
       <a href="https://github.com/riad185/chill-lang" class="btn outline">View on GitHub</a>
@@ -83,7 +84,7 @@
       </div>
       <div class="card">
         <h3>Keeps it small</h3>
-        <p>Print, variables, math, if/else, loops, functions, input. That's it.</p>
+        <p>Print, variables, math, if/else, loops, functions, input. That's it. Enough to build stuff.</p>
       </div>
     </div>
   </div>
@@ -91,22 +92,56 @@
 
 <section id="syntax">
   <div class="wrap">
-    <h2>Syntax</h2>
+    <h2>Language Reference</h2>
+    <h3>Print</h3>
+    <pre><code>say "hello world"</code></pre>
+    <h3>Variables</h3>
+    <pre><code>name is "Riad"
+age is 20</code></pre>
+    <h3>Math</h3>
+    <pre><code>say a + b
+say "age is " + age</code></pre>
+    <h3>If / Else</h3>
+    <pre><code>if mood is "good" then
+    say "nice"
+else
+    say "stay chill"
+end</code></pre>
+    <h3>Loops</h3>
+    <pre><code>repeat 3 times
+    say "vibe ✅"
+end</code></pre>
+    <h3>Functions</h3>
+    <pre><code>to greet someone:
+    say "hello " + someone
+end
+
+greet "Riad"</code></pre>
+    <h3>Input</h3>
+    <pre><code>what is your name? -> n</code></pre>
+    <h3>Comments</h3>
+    <pre><code># this is a comment</code></pre>
+  </div>
+</section>
+
+<section id="examples">
+  <div class="wrap">
+    <h2>Full Example</h2>
     <pre><code>say "hello world 🍃"
 
 name is "Riad"
 age is 20
 
 if name is "Riad" then
-    say "hi " + name
+    say "hi " + name + ", you are " + age
 end
 
 repeat 3 times
-    say "vibe check ✅"
+    say "vibe check passed ✅"
 end
 
 to greet someone:
-    say "hello " + someone
+    say "hello " + someone + "! stay chill 🌿"
 end
 
 greet "Riad"
@@ -123,7 +158,7 @@ say "nice to meet you " + your_name</code></pre>
 cd chill-lang
 make
 ./chill samples/hello.chill</pre>
-    <p>That's it. Print, variables, math, if/else, loops, functions, input.</p>
+    <p>That's it. Print, variables, math, if/else, loops, functions, input. No dependencies besides a C compiler.</p>
   </div>
 </section>
 
