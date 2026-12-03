@@ -32,13 +32,13 @@ say "nice to meet you " + your_name
 git clone https://github.com/riad185/chill-lang.git
 cd chill-lang
 make
-./install.sh        # installs chill to /usr/local/bin (on your PATH)
+./install.sh        # installs chill to your PATH
 ```
 
-Now run from anywhere:
+Now run any `.chill` file from any folder:
 
 ```bash
-chill file.chill
+chill riad.chill
 ```
 
 Or without installing:

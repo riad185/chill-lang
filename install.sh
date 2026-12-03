@@ -1,21 +1,26 @@
 #!/bin/sh
-# Install chill to /usr/local/bin so it's on your PATH
+# Install chill so you can run `chill file.chill` from anywhere.
 set -e
-
-PREFIX="${PREFIX:-/usr/local}"
-BIN="$PREFIX/bin/chill"
 
 if [ ! -f chill ]; then
     echo "building chill..."
     cc -O2 -Wall -Wextra -o chill chill.c -lm
 fi
 
-echo "installing chill to $BIN ..."
-install -m 0755 chill "$BIN"
+# Try system-wide install first, fall back to ~/.local/bin
+if install -m 0755 chill /usr/local/bin/chill 2>/dev/null; then
+    BIN=/usr/local/bin/chill
+else
+    mkdir -p ~/.local/bin
+    install -m 0755 chill ~/.local/bin/chill
+    BIN=~/.local/bin/chill
+fi
 
 echo ""
-echo "installed. run from anywhere:"
+echo "✅ installed chill to $BIN"
+echo ""
+echo "Run a chill file from any folder:"
 echo "  chill file.chill"
 echo ""
-echo "try:"
-echo '  chill samples/hello.chill'
+echo "Example:"
+echo "  chill samples/hello.chill"
